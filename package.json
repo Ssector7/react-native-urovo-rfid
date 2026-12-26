@@ -5,7 +5,7 @@
   "main": "src/index",
   "author": "Raphael Meireles <raphael.meireles@ssector7.com> (https://github.com/rafaax)",
   "license": "MIT",
-  "homepage": "https://github.com/rafaax/react-native-urovo-rfid#readme",
+  "homepage": "https://github.com/Ssector7/react-native-urovo-rfid#readme",
   "keywords": [
     "react-native",
     "urovo",
@@ -19,6 +19,6 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/rafaax/react-native-urovo-rfid"
+    "url": "https://github.com/Ssector7/react-native-urovo-rfid"
   }
 }
