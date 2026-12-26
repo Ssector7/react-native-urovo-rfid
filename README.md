@@ -17,17 +17,17 @@ npm install react-native-urovo-rfid
 
 #### Alternative: GitHub Packages
 
-The package is also published to [GitHub Packages](https://github.com/rafaax/react-native-urovo-rfid/pkgs/npm/react-native-urovo-rfid) as `@rafaax/react-native-urovo-rfid`. GitHub's npm registry requires authentication even for public packages, so create a personal access token (classic) with the `read:packages` scope and add this to your project's `.npmrc`:
+The package is also published to [GitHub Packages](https://github.com/Ssector7/react-native-urovo-rfid/pkgs/npm/react-native-urovo-rfid) as `@ssector7/react-native-urovo-rfid`. GitHub's npm registry requires authentication even for public packages, so create a personal access token (classic) with the `read:packages` scope and add this to your project's `.npmrc`:
 
 ```
-@rafaax:registry=https://npm.pkg.github.com
+@ssector7:registry=https://npm.pkg.github.com
 //npm.pkg.github.com/:_authToken=YOUR_GITHUB_TOKEN
 ```
 
 Then install it:
 
 ```bash
-npm install @rafaax/react-native-urovo-rfid
+npm install @ssector7/react-native-urovo-rfid
 ```
 
 ### Mandatory Requirement (Urovo SDK)

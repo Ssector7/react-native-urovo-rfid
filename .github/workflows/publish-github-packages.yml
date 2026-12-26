@@ -18,9 +18,9 @@ jobs:
         with:
           node-version: 20
           registry-url: https://npm.pkg.github.com
-          scope: '@rafaax'
+          scope: '@ssector7'
       - name: Scope the package name for GitHub Packages
-        run: npm pkg set name=@rafaax/react-native-urovo-rfid
+        run: npm pkg set name=@ssector7/react-native-urovo-rfid
       - run: npm publish
         env:
           NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
